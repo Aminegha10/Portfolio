@@ -187,12 +187,10 @@ const About = () => {
                   <div className="text-center xl:text-left">
                     <h3 className="h3 mb-4">Know More About Me</h3>
                     <p className="subtitle max-w-xl mx-auto xl:mx-0">
-                      Passionate about leveraging technology to build innovative
-                      solutions, Rohit Singh is a 23-year-old Full Stack
-                      Developer based in kolkata, India, with a Bachelor of
-                      Science degree, obtained from Bangabashi Morning College,
-                      they have cultivated a strong foundation in both
-                      theoretical knowledge and practical skills.
+                    Passionate about technology and customer service, 
+                    Ghanim Mohamed Amine is a 23-year-old professional based in Casablanca,
+                     Morocco. He holds a Bachelor’s degree in Information Systems and Digital Transformation, 
+                    with experience in Full Stack Development and strong communication and problem-solving skills.
                     </p>
                     {/* <p className="subtitle max-w-xl mx-auto xl:mx-0">Driven by a curiosity for exploring new technologies and a commitment to continuous learning, Rohit Singh specializes in crafting seamless web applications that deliver exceptional user experiences. Proficient in a variety of programming languages and frameworks, including JavaScript, React.js, Node.js, and more, they possess a versatile skill set that enables them to tackle challenges across the full development stack.</p> */}
                     {/* <p className="subtitle max-w-xl mx-auto xl:mx-0">With a commitment to excellence and a passion for pushing the boundaries of what's possible, Rohit Singh is poised to make a meaningful impact in the world of technology and beyond.
