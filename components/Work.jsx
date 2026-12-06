@@ -17,6 +17,27 @@ import ProjectCard from "./ProjectCard";
 
 const projectData = [
   {
+    image: "/work/12.png",
+    category: "fullstack",
+    name: "Movies-Vault",
+    description:"A movie management application built with Spring Boot, allowing users to browse, organize, and manage movies through a secure and user-friendly interface.",
+    link: "/",
+    isHosted: false,
+    stack: ["Next.js", "Spring Boot", "MySQL", "Java"],
+    github: "https://github.com/Monimrihane41/movie-vault.git"
+  },
+  {
+    image: "/work/11.png",
+    category: "fullstack",
+    name: "Dashboard",
+    description:
+      "A Next.js dashboard that tracks email orders in real time and visualizes sales, orders, and customer data through interactive analytics.",
+    link: "/",
+    isHosted: false,
+    stack: ["Next.js", "Node.js", "Express", "MongoDB"],
+    github: "https://github.com/Aminegha10/Listening-email",
+  },
+  {
     image: "/work/7.png",
     category: "react js",
     name: "Juicy",
@@ -25,15 +46,15 @@ const projectData = [
     link: "https://juicy-animation.vercel.app/",
     github: "https://github.com/Aminegha10/Juicy_Animation",
   },
-   {
-  image: "/work/9.png",
-  category: "next js",
-  name: "Dead Cells Guide Companion",
-  description:
-    "A companion web app for Dead Cells, offering detailed guides, weapon stats, biome maps, and tips to enhance your gameplay experience.",
-  link: "https://dead-cells.vercel.app/",
-  github: "https://github.com/Aminegha10/DeadCells",
-},
+  {
+    image: "/work/9.png",
+    category: "next js",
+    name: "Dead Cells Guide Companion",
+    description:
+      "A companion web app for Dead Cells, offering detailed guides, weapon stats, biome maps, and tips to enhance your gameplay experience.",
+    link: "https://dead-cells.vercel.app/",
+    github: "https://github.com/Aminegha10/DeadCells",
+  },
   {
     image: "/work/6.png",
     category: "react js",
@@ -68,6 +89,7 @@ const projectData = [
     description:
       "Reservation App connects users with service providers, allowing them to book appointments and schedule meetings easily.",
     link: "https://reservatiionappfront.vercel.app/",
+    stack: ["Next.js", "Node.js", "Express", "MongoDB"],
     github: "https://github.com/Aminegha10/ReservatiionApp.git",
   },
 
@@ -78,6 +100,8 @@ const projectData = [
     description:
       "A full-stack website providing lifestyle insights and personalized product recommendations, including music and story styles.",
     link: "/",
+    isHosted: false,
+    stack: ["MongoDB", "Express", "React", "Node.js"],
     github: "/",
   },
   {
@@ -105,6 +129,7 @@ const projectData = [
     description:
       "lorem ipsum dolor aquidijproit  codlflrjl  fdopfjlf fa fljdlf fjls f",
     link: "/",
+    isHosted: false,
     github: "/",
   },
 ];

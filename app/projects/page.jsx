@@ -4,13 +4,25 @@ import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import ProjectCard from "@/components/ProjectCard";
 
 const projectData = [
+   {
+    image: "/work/12.png",
+    category: "fullstack",
+    name: "Movies-Vault",
+    description:"A movie management application built with Spring Boot, allowing users to browse, organize, and manage movies through a secure and user-friendly interface.",
+    link: "/",
+    isHosted: false,
+    stack: ["Next.js", "Spring Boot", "MySQL", "Java"],
+    github: "https://github.com/Monimrihane41/movie-vault.git"
+  },
   {
     image: "/work/11.png",
-    category: "next js",
+    category: "fullstack",
     name: "Dashboard",
     description:
       "A modern Next.js dashboard that monitors incoming email orders in real time, automatically extracts and visualizes sales, orders, and customer data through interactive analytics and reporting.",
-    link: "https://ai-chat-pizg.vercel.app/",
+    link: "/",
+    isHosted: false,
+    stack: ["Next.js", "Node.js", "Express", "MongoDB"],
     github: "https://github.com/Aminegha10/Listening-email",
   },
   {
@@ -83,6 +95,7 @@ const projectData = [
     description:
       "Reservation App connects users with service providers, allowing them to book appointments and schedule meetings easily.",
     link: "https://reservatiionappfront.vercel.app/",
+    stack: ["Next.js", "Node.js", "Express", "MongoDB"],
     github: "https://github.com/Aminegha10/ReservatiionApp.git",
   },
 
@@ -93,6 +106,8 @@ const projectData = [
     description:
       "A full-stack website providing lifestyle insights and personalized product recommendations, including music and story styles.",
     link: "/",
+    isHosted: false,
+    stack: ["MongoDB", "Express", "React", "Node.js"],
     github: "/",
   },
   {

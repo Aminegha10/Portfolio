@@ -198,15 +198,18 @@ const Reviews = () => {
                   <CardDescription className="text-lg text-muted-foreground mb-2">
                     {person.review}
                   </CardDescription>
-                  <CardDescription className="text-lg flex gap-2 text-muted-foreground">
-                    {person.social.map((item) => {
+                  <div className="text-lg flex gap-2 text-muted-foreground">
+                    {person.social.map((item, socialIndex) => {
                       return (
-                        <div className="cursor-pointer transition-all duration-200 hover:scale-75 hover:text-primary">
+                        <div
+                          key={socialIndex}
+                          className="cursor-pointer transition-all duration-200 hover:scale-75 hover:text-primary"
+                        >
                           <Link href={item.path}>{item.name}</Link>
                         </div>
                       );
                     })}
-                  </CardDescription>
+                  </div>
                 </Card>
               </SwiperSlide>
             );
